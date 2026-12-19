@@ -9,6 +9,7 @@ I recently completed my BS in Information Technology from Virtual University of 
 - Working as a **Frontend Development Intern at URRAAN**, completing hands-on tasks step by step
 - Pushing my work to GitHub as I build, so my progress is visible in my repositories
 - Focusing on front-end fundamentals and uploading **JavaScript projects** as I complete them
+- Building responsive component-based interfaces while learning and practicing **React**
 
 ## Tech Stack
 
@@ -26,12 +27,13 @@ I recently completed my BS in Information Technology from Virtual University of 
 - **HTML and CSS** for accessible, responsive page structure and styling
 - **Tailwind CSS** for fast, consistent interface development
 - **JavaScript** fundamentals through ongoing practice, with projects uploaded as I build them
+- **React** fundamentals, components, props, state, and hooks through hands-on practice
 
 ## Roadmap
 
 1. **JavaScript** (in progress): DOM, events, ES6+, and hands-on projects
 2. **TypeScript**: type-safe, scalable code
-3. **React**: component-based UI development
+3. **React** (in progress): components, props, state, hooks, and hands-on projects
 4. **Full Stack Development**: backend, databases, and complete applications
 
 ## Featured project
